@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+
+<!--
+ * @author      Andreas Knollmann
+ * @copyright   Copyright (c) 2014-2026 Softwareentwicklung Andreas Knollmann
+ * @license     http://www.opensource.org/licenses/mit-license.php MIT
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <section id="infrangible_newslettercheckout" translate="label" type="text" sortOrder="1290" showInDefault="1" showInWebsite="1" showInStore="1">
+            <label>Newsletter in the Checkout</label>
+            <tab>infrangible</tab>
+            <resource>Infrangible_NewsletterCheckout::config_infrangible_newslettercheckout</resource>
+            <group id="general" translate="label" type="text" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>General</label>
+                <field id="agreement" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Agreement</label>
+                    <comment>An optional agreement of the terms and conditions. Customers who select it in the checkout are subscribed to the newsletter.</comment>
+                    <source_model>Infrangible\Core\Model\Config\Source\Agreement</source_model>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>
