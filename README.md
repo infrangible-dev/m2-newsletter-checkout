@@ -17,11 +17,11 @@ the order, together with the text that the customer saw.
 
 ## Setup
 
-1. Create an agreement for the newsletter under Stores > Settings > Terms and Conditions with **Applied: Optionally**, for
-   each store view with its own text if needed. The checkbox text could be "I want to receive the newsletter. I can
+1. Create an agreement for the newsletter under Stores > Settings > Terms and Conditions with **Applied: Optionally**,
+   for each store view with its own text if needed. The checkbox text could be "I want to receive the newsletter. I can
    unsubscribe at any time."
-2. Enable the agreements in the checkout: Stores > Configuration > Sales > Checkout > Checkout Options > Enable Terms and
-   Conditions.
+2. Enable the agreements in the checkout: Stores > Configuration > Sales > Checkout > Checkout Options > Enable Terms
+   and Conditions.
 3. Select the agreement under Stores > Configuration > Infrangible Solutions > Newsletter in the Checkout, per store
    view. Without selection, the module does nothing.
 
