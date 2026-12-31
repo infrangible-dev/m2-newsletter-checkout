@@ -49,8 +49,10 @@ class Subscription
     }
 
     /**
-     * Subscribes the customer of an order. Several events or orders of the same cart only count once, because each time
-     * Magento would send the mail with the confirmation link again.
+     * Subscribes the customer of an order.
+     *
+     * Several events or orders of the same cart only count once, because each time Magento would
+     * send the mail with the confirmation link again.
      *
      * @param Order $order
      * @param Quote $quote
